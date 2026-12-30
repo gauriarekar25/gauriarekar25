@@ -37,12 +37,12 @@
 # 👩‍💻 02 — About Me
 
 ```yaml
-Name       : Gauri Sunil Arekar
+Name       : Gauri Arekar
 Role       : Full Stack Developer | Aspiring Software Engineer
 Education  : Third Year B.Tech Information Technology
 College    : Sipna College of Engineering and Technology
 Location   : Amravati, Maharashtra, India
-Focus      : Java | Python | Web Development | AI/ML
+Focus      : Java | Web Development 
 Status     : Always Learning and Building Projects
 ```
 
@@ -54,7 +54,6 @@ I enjoy exploring new technologies, developing web applications and continuously
 
 - 💻 Developing full-stack web applications.
 - ☕ Practicing Java and Data Structures & Algorithms.
-- 🐍 Exploring Python and its applications.
 - 🤖 Learning Artificial Intelligence and Machine Learning.
 - 🚀 Building innovative projects.
 - 🎯 Improving problem-solving and coding skills.
@@ -68,7 +67,7 @@ I enjoy exploring new technologies, developing web applications and continuously
 ### 💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,php"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css,php"/>
 </p>
 
 ### 🎨 Frontend Development
@@ -131,30 +130,8 @@ I enjoy exploring new technologies, developing web applications and continuously
 
 ---
 
-# 🏆 06 — Achievements & Certifications
 
-### 🎖️ GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=gauriarekar25&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
-
-</div>
-
-### 📜 Certifications
-
-- Add your technical certifications here.
-- Add your online course completion certificates here.
-- Add your internship certificates here.
-
-### 🚀 Hackathons & Competitions
-
-- Add your hackathon participation details here.
-- Add your coding competition achievements here.
-
----
-
-# 💻 07 — Coding Profiles
+# 💻 06 — Coding Profiles
 
 <div align="center">
 
@@ -178,7 +155,7 @@ I enjoy exploring new technologies, developing web applications and continuously
 
 ---
 
-# 📩 08 — Contact Me
+# 📩 07 — Contact Me
 
 <div align="center">
 
@@ -199,18 +176,6 @@ I'm always interested in connecting with developers, learning new technologies a
 </div>
 
 ---
-
-# 👀 09 — Profile Visitors
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=gauriarekar25&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
 
 ### 💙 Thanks for visiting my GitHub profile!
 
